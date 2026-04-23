@@ -1,0 +1,4 @@
+project_id = "ygqatpqaoyzwdytildre"
+
+[functions.analyze-symptoms]
+verify_jwt = true
